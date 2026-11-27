@@ -1,6 +1,6 @@
 # Brew & Bean Cafe
 
-> Markdown version of [the Brew & Bean Cafe site](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/). Brew & Bean Cafe is an animated cafe site with a menu and cart, by Nadeem Mazhar (Nadeem Dev Apps). An assignment project, fully working end to end.
+> [Brew & Bean Cafe](https://brew-and-bean.nadeem-devapps.workers.dev/) — an animated cafe site with a menu and cart, by Nadeem Mazhar (Nadeem Dev Apps). An assignment project, fully working end to end.
 
 # An animated cafe site with a menu and cart.
 
@@ -22,13 +22,5 @@ Live site: https://brew-and-bean.nadeem-devapps.workers.dev/
 1. **Browse the menu.** Look through the dishes with their prices in PKR.
 2. **Add to the cart.** Add what you want and check the order before sending.
 3. **Send it on WhatsApp.** The order goes to the cafe as a WhatsApp message — that is the whole checkout.
-
-## Pages
-
-- [Home](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/)
-- [Features](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/features/)
-- [About](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/about/)
-- [Privacy](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/privacy/)
-- [Terms](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/terms/)
 
 More from Nadeem Dev Apps → https://nadeem-dev-apps.pages.dev/

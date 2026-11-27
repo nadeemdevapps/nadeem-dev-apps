@@ -1,6 +1,6 @@
 # CV Creator Pro
 
-> Markdown version of [the CV Creator Pro site](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/). CV Creator Pro is a one-page CV maker that runs entirely in the browser, by Nadeem Mazhar (Nadeem Dev Apps).
+> [CV Creator Pro](https://cv-creator-pro.nadeem-devapps.workers.dev/) — a one-page CV maker that runs entirely in the browser, by Nadeem Mazhar (Nadeem Dev Apps).
 
 # A one-page CV maker in the browser.
 
@@ -36,12 +36,5 @@ Every edit is saved in the browser's own storage on your device, and restored wh
 ## Private by design
 
 No server. No account. No upload. Nothing leaves your machine — there is no backend, no analytics on your CV data, and no tracking. Your photo stays local. One third-party request: the page loads fonts from Google Fonts. Nothing else leaves your machine.
-
-## Pages
-
-- [Home](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/)
-- [Features](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/features/)
-- [About](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/about/)
-- [Privacy](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/privacy/)
 
 More from Nadeem Dev Apps → https://nadeem-dev-apps.pages.dev/

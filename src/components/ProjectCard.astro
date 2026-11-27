@@ -33,7 +33,7 @@ const href = project.link
     {project.status && (<span class="status">{project.status}</span>)}
     {project.stack && (<span class="stack">{project.stack}</span>)}
     <p>{project.description}</p>
-    {project.bullets && (<ul>{' '}{project.bullets.map((bullet, i) => (<><li>{bullet}</li>{i < project.bullets.length - 1 ? ' ' : ''}</>))}{' '}</ul>)}{project.link ? (<>{' '}<a class="link" href={href} set:html={project.link.label} />{' '}</>) : project.nolink ? (<>{' '}<span class="nolink">{project.nolink}</span>{' '}</>) : null}</div>
+    {project.bullets && (<ul>{' '}{project.bullets.map((bullet, i) => (<><li>{bullet}</li>{i < project.bullets.length - 1 ? ' ' : ''}</>))}{' '}</ul>)}{project.link ? (<>{' '}<a class="link" href={href} {...(project.link.external ? { target: '_blank', rel: 'noopener' } : {})} set:html={project.link.label} />{' '}</>) : project.nolink ? (<>{' '}<span class="nolink">{project.nolink}</span>{' '}</>) : null}</div>
 </article>
 
 <style>

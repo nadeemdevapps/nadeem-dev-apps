@@ -85,8 +85,8 @@ export const projects: Project[] = [
     stack: 'TanStack Start · React',
     description:
       'A one-page CV maker that runs entirely in the browser — fill it in, pick a look, download a clean A4 PDF.',
-    bullets: ['Pick theme and template', 'One-page A4 PDF download', 'Runs fully in the browser'],
-    link: { href: 'products/cv-creator-pro/', label: "Open CV Creator Pro's site →" },
+    bullets: ['Six themes, five templates', 'One-page A4 PDF download', 'No account, no upload — fully private', 'Saves in your browser'],
+    link: { href: 'https://cv-creator-pro.nadeem-devapps.workers.dev/', label: 'Open the app →', external: true },
     category: 'web',
   },
   {
@@ -112,9 +112,9 @@ export const projects: Project[] = [
     status: 'Live on Cloudflare Workers · Assignment project',
     stack: 'TanStack Start · React',
     description:
-      'An animated cafe site with a menu and cart — your order is sent straight to the cafe as a WhatsApp message.',
-    bullets: ['Menu and cart', 'Order sent as a WhatsApp message', 'Fully animated'],
-    link: { href: 'products/brew-and-bean/', label: "Open Brew & Bean's site →" },
+      'An animated cafe site with a menu in PKR and a cart — your order is sent straight to the cafe as a WhatsApp message.',
+    bullets: ['Menu with prices in PKR', 'Cart to review your order', 'Order sent as a WhatsApp message', 'Fully animated — nothing to install'],
+    link: { href: 'https://brew-and-bean.nadeem-devapps.workers.dev/', label: 'Visit the live site →', external: true },
     category: 'web',
   },
 ];

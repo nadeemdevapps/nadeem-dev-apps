@@ -19,16 +19,14 @@ const { title, description, productName, productBase, jsonLd, developerSection =
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const siteUrl = Astro.site?.href ?? 'https://nadeem-dev-apps.pages.dev/';
 // BreadcrumbList (SEO L2): Home → Work → product → sub-page. ProductLayout
-// serves the MsgLoop, Brew & Bean and Nydrex Suite pages; the product name
+// serves the MsgLoop and Nydrex Suite pages; the product name
 // comes from the URL segment via a small mapping (falling back to the
 // productName prop), and the sub-page name (privacy / terms / features /
 // about) is the segment capitalised. Follows the JSON-LD style of the
 // FAQPage block in src/pages/products/msgloop.astro.
 const productDisplayNames: Record<string, string> = {
   'msgloop': 'MsgLoop',
-  'brew-and-bean': 'Brew & Bean Cafe',
   'nydrex-suite': 'Nydrex Suite',
-  'cv-creator-pro': 'CV Creator Pro',
 };
 const pathSegments = Astro.url.pathname.split('/').filter(Boolean);
 const productSegment = pathSegments[1] ?? '';

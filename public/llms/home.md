@@ -55,7 +55,7 @@ A **one-page CV maker in the browser** — fill it in, pick a look, download a c
 
 Live app: https://cv-creator-pro.nadeem-devapps.workers.dev/
 
-[Open CV Creator Pro's site](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/)
+[Open the app →](https://cv-creator-pro.nadeem-devapps.workers.dev/)
 
 ### Nydrex Suite
 
@@ -77,6 +77,6 @@ An **animated cafe site with a menu and cart** — orders are sent to the cafe a
 
 Live site: https://brew-and-bean.nadeem-devapps.workers.dev/
 
-[Open Brew & Bean Cafe's site](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/)
+[Visit the live site →](https://brew-and-bean.nadeem-devapps.workers.dev/)
 
 I build for myself first — the rest of the work is on the [About page](https://nadeem-dev-apps.pages.dev/about/).

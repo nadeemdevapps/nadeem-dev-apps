@@ -16,13 +16,9 @@
 - [Kaizenly About](https://nadeem-dev-apps.pages.dev/products/kaizenly/about/)
 - [Kaizenly Download](https://nadeem-dev-apps.pages.dev/products/kaizenly/download/)
 - [MsgLoop](https://nadeem-dev-apps.pages.dev/products/msgloop/): a WhatsApp sender for Android. Send one message many times, now or on a schedule. Local-first, no account, no server. Android app only — no separate live site.
-- [CV Creator Pro](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/): a one-page CV maker that runs entirely in the browser — fill it in, pick a look, download a clean A4 PDF. Live app: https://cv-creator-pro.nadeem-devapps.workers.dev/
-- [CV Creator Pro Features](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/features/)
-- [CV Creator Pro About](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/about/)
+- [CV Creator Pro](https://cv-creator-pro.nadeem-devapps.workers.dev/): a one-page CV maker that runs entirely in the browser — fill it in, pick a look, download a clean A4 PDF. Free, no account, no upload.
 - [Nydrex Suite](https://nadeem-dev-apps.pages.dev/products/nydrex-suite/): an Electron desktop suite for retail — point of sale and inventory, with customer and supplier ledgers and reporting. Windows desktop app, no live site. Two free 5-day trials: Medical Suite for medical stores, Solar Suite for solar businesses.
-- [Brew & Bean Cafe](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/): an animated cafe site with a menu and cart — orders are sent to the cafe as a WhatsApp message. An assignment project, fully working end to end. Live site: https://brew-and-bean.nadeem-devapps.workers.dev/
-- [Brew & Bean Cafe Features](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/features/)
-- [Brew & Bean Cafe About](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/about/)
+- [Brew & Bean Cafe](https://brew-and-bean.nadeem-devapps.workers.dev/): an animated cafe site with a menu and cart — orders are sent to the cafe as a WhatsApp message. An assignment project, fully working end to end.
 
 ## Concepts
 
@@ -39,13 +35,7 @@
 - [Tsumly](https://nadeem-dev-apps.pages.dev/products/tsumly/)
 - [Kaizenly](https://nadeem-dev-apps.pages.dev/products/kaizenly/)
 - [MsgLoop](https://nadeem-dev-apps.pages.dev/products/msgloop/)
-- [CV Creator Pro](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/)
-- [CV Creator Pro Features](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/features/)
-- [CV Creator Pro About](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/about/)
 - [Nydrex Suite](https://nadeem-dev-apps.pages.dev/products/nydrex-suite/)
-- [Brew & Bean Cafe](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/)
-- [Brew & Bean Cafe Features](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/features/)
-- [Brew & Bean Cafe About](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/about/)
 - [Tally Bar concept](https://nadeem-dev-apps.pages.dev/concepts/tally-bar/)
 - [Look Out Below concept](https://nadeem-dev-apps.pages.dev/concepts/look-out-below/)
 - [Stitch & Tan concept](https://nadeem-dev-apps.pages.dev/concepts/stitch-and-tan/)
@@ -59,9 +49,6 @@
 - [Kaizenly Terms of Use](https://nadeem-dev-apps.pages.dev/products/kaizenly/terms/)
 - [MsgLoop Privacy Policy](https://nadeem-dev-apps.pages.dev/products/msgloop/privacy/)
 - [MsgLoop Terms of Use](https://nadeem-dev-apps.pages.dev/products/msgloop/terms/)
-- [CV Creator Pro Privacy Policy](https://nadeem-dev-apps.pages.dev/products/cv-creator-pro/privacy/)
-- [Brew & Bean Cafe Privacy Policy](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/privacy/)
-- [Brew & Bean Cafe Terms of Use](https://nadeem-dev-apps.pages.dev/products/brew-and-bean/terms/)
 - [Privacy Policy](https://nadeem-dev-apps.pages.dev/privacy/)
 - [Terms of Use](https://nadeem-dev-apps.pages.dev/terms/)
 
