@@ -85,7 +85,7 @@ export const projects: Project[] = [
     stack: 'TanStack Start · React',
     description:
       'A one-page CV maker that runs entirely in the browser — fill it in, pick a look, download a clean A4 PDF.',
-    bullets: ['Six themes, five templates', 'One-page A4 PDF download', 'No account, no upload — fully private', 'Saves in your browser'],
+    bullets: ['Six themes, six templates', 'One-page A4 PDF download', 'No account, no upload — fully private', 'Saves in your browser'],
     link: { href: 'https://cv-creator-pro.nadeem-devapps.workers.dev/', label: 'Open the app →', external: true },
     category: 'web',
   },
