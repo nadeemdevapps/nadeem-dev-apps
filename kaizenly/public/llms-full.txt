@@ -13,7 +13,7 @@ Kaizenly is a strict focus guard for Android. Pick a duration, pick a bag of
 distracting apps, and they stay blocked until the session ends. Leaving early
 costs parachutes — and there is no easy way out. That strictness is the point.
 
-No download yet — the app is in development.
+Free and open source — get the Android APK on GitHub Releases: https://github.com/nadeemdevapps/blockit-kaizenly/releases
 
 ### Why Kaizenly?
 
@@ -479,8 +479,8 @@ exported by the user.
 
 Everything is free — sounds, bags, routines, and parachutes, and so are the
 custom card, sessions up to 12 hours, and silence during sessions. The app is
-still in development: there is no download yet, and one will appear only when
-it is real.
+free and open source: the Android APK is available from GitHub
+Releases (https://github.com/nadeemdevapps/blockit-kaizenly/releases).
 
 ### Why the name — Kaizen, daily.
 
@@ -519,12 +519,12 @@ More from Nadeem Dev Apps: https://nadeem-dev-apps.pages.dev/
 
 ## Download
 
-### No download yet.
+### Download Kaizenly.
 
-Kaizenly is still in development. There is no Play Store listing, no APK, and
-no download button yet — those will appear here only when they are real.
-There is no Play Store badge, rating, or review yet because there is no public
-listing.
+Kaizenly is free and open source. The Android APK is on GitHub Releases
+(https://github.com/nadeemdevapps/blockit-kaizenly/releases) — pick the latest release and download the release APK. There is no
+Play Store listing yet, so Android may ask you to allow installing from your
+browser. The source code is public in the same repository.
 
 ### What to expect — When it arrives, this is what you get.
 

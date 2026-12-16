@@ -9,7 +9,7 @@
 - [Features](https://nadeem-dev-apps.pages.dev/products/kaizenly/features/): Every feature, in detail — focus sessions, routines, the Tower, parachutes, sounds, stats, widgets, settings, backup — everything free.
 - [Gallery](https://nadeem-dev-apps.pages.dev/products/kaizenly/gallery/): Real screens from the app. App screenshots are on the way.
 - [About](https://nadeem-dev-apps.pages.dev/products/kaizenly/about/): About Kaizenly — built for a phone that would not stay down. Why the name, the philosophy (strict about the session, gentle about the person), and the solo developer behind it.
-- [Download](https://nadeem-dev-apps.pages.dev/products/kaizenly/download/): No download yet — the app is in development. What to expect when it arrives: everything free, no account, local-first, no tracking.
+- [Download](https://nadeem-dev-apps.pages.dev/products/kaizenly/download/): Free and open source; Android APK on GitHub Releases (https://github.com/nadeemdevapps/blockit-kaizenly/releases). Everything free, no account, local-first, no tracking. No Play Store listing yet.
 - [Privacy Policy](https://nadeem-dev-apps.pages.dev/products/kaizenly/privacy/): Kaizenly collects almost nothing. Sessions, bags, routines, and settings live on your device; there is no account, no analytics, no tracking.
 - [Terms of Use](https://nadeem-dev-apps.pages.dev/products/kaizenly/terms/): Kaizenly is provided as-is. Sessions are designed to be hard to break: leaving early costs a parachute.
 

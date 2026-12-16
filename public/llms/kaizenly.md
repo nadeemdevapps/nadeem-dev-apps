@@ -6,7 +6,7 @@
 
 Kaizenly is a **strict, local-first focus guard** for Android: pick a time, pick the apps that distract you, and start a session. Everything in the bag stays shut until the timer ends, and quitting early costs parachutes, so ending is a deliberate choice.
 
-No download yet — the app is in development.
+Free and open source — get the Android APK on GitHub Releases: https://github.com/nadeemdevapps/blockit-kaizenly/releases
 
 ## Why "Kaizenly"?
 
