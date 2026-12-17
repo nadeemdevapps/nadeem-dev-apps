@@ -2,9 +2,9 @@
 
 > Markdown version of [the MsgLoop site](https://nadeem-dev-apps.pages.dev/products/msgloop/). MsgLoop is a local-first WhatsApp message scheduler for Android, by Nadeem Mazhar (Nadeem Dev Apps).
 
-# Send the same message, up to 500 times — on schedule.
+# Send the same message, up to 2,000 times — on schedule.
 
-MsgLoop is a **local-first WhatsApp message scheduler** for Android. Log in once inside the app, then send one message up to 500 times — right now, or at a time you pick — and queue several tasks to run one after another. Everything runs on your phone: **no account, no server, no tracking**, and no data leaves the device except through WhatsApp itself.
+MsgLoop is a **local-first WhatsApp message scheduler** for Android. Log in once inside the app, then write up to 30 messages, each with its own count, and set how many times the set repeats — up to 2,000 sends to one number — right now, or at a time you pick — and queue several tasks to run one after another. Everything runs on your phone: **no account, no server, no tracking**, and no data leaves the device except through WhatsApp itself.
 
 Android app only — no separate live site.
 
@@ -16,16 +16,19 @@ MsgLoop automates WhatsApp Web, which WhatsApp's Terms of Service do not allow �
 
 ## What MsgLoop does
 
+- **Multi-message loop** — one task holds up to 30 message boxes, each with its own text and count. Set how many times the whole set repeats — the total across the task is capped at 2,000 sends, all to one number.
 - **Schedule for later** — start now, in 5, 15, or 30 minutes, in 1 or 3 hours, or at a clock time. An exact alarm fires the task at the time you picked when Android allows exact alarms.
-- **Send now, up to 500 times** — one message to one number, repeated 1 to 500 times. The number must be 7–15 digits with its country code and no leading 0, and the message can span several lines.
+- **Send now, up to 2,000 times** — one message to one number, repeated 1 to 2,000 times. The number must be 7–15 digits with its country code and no leading 0, and the message can span several lines.
 - **A delay you control** — 0.3, 1, 2, or 5 seconds between sends, or a custom delay from 0 to 60 seconds. Longer delays are the safer choice for large counts.
 - **A queue that runs one task at a time** — send-now tasks run first, then scheduled tasks in time order.
 - **A queue that survives anything** — tasks are stored on the phone, so they survive the app being closed, the phone restarting, and alarms being cleared.
-- **Keeps going in the background** — sending runs in a foreground service, so it continues with the app closed or the phone locked, with a notification showing progress.
+- **Keeps going in the background** — sending keeps running in the background, so it continues with the app closed or the phone locked, with a notification showing progress.
 - **Live progress and time estimate** — sent, failed, and remaining counts with a live estimate of the time left, and a live view of the WhatsApp Web page itself.
 - **Stop, cancel, and reorder** — stop just the running task, stop everything including the queue, cancel any scheduled task, or move a task up or down.
 - **Every send is verified** — each message is checked and retried once if it did not go through.
 - **History of finished tasks** — the last 30 finished tasks stay on the phone, with the number, sent and failed counts, the result, and the first 200 characters of the message.
+- **Resume from Recents** — a task that stopped or failed is not lost. Pick it up from Recents and it resumes from where it stopped, instead of starting over.
+- **Saved messages** — save the messages you send often and reuse them in new tasks, instead of typing them again.
 - **One-time login, saved on the phone** — scan the WhatsApp Web QR code once in the app's own browser, and the session is saved.
 - **Private by design** — no account, no analytics, no tracking, no ads. Your login, tasks, and history stay on the phone; Android backup is off.
 
@@ -37,9 +40,13 @@ One task sends to one number. There is no daily or weekly repeat, no group chats
 
 No. Each MsgLoop task fires once, at the time you pick. There is no daily or weekly repeat.
 
+### Can I send different messages in one task?
+
+Yes. One task holds up to 30 message boxes, each with its own text and count, and the whole set repeats as many times as you set — up to 2,000 sends in total. Every message in the task goes to the same one number.
+
 ### How many times can MsgLoop send one message?
 
-Up to 500 times per task, to one number per task. Group chats are not supported — MsgLoop opens a one-to-one chat.
+Up to 2,000 sends per task, to one number per task. Each message box has its own count, the set repeats, and the total across the task is capped at 2,000. Group chats are not supported — MsgLoop opens a one-to-one chat.
 
 ### Where do my messages and my WhatsApp login live?
 

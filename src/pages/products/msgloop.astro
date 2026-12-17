@@ -4,7 +4,7 @@ import ProductLayout from '../../layouts/ProductLayout.astro';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const siteUrl = Astro.site?.href ?? 'https://nadeem-dev-apps.pages.dev/';
 const description =
-  'MsgLoop is a local-first WhatsApp scheduler for Android — send one message up to 500 times. No account, no server. Automating WhatsApp carries a ban risk.';
+  'MsgLoop is a local-first WhatsApp scheduler for Android — write up to 30 messages, each with its own count, and send up to 2,000 times to one number. No account, no server. Automating WhatsApp carries a ban risk.';
 const faqs = [
   {
     question: 'Does MsgLoop send the same message every day automatically?',
@@ -12,9 +12,14 @@ const faqs = [
       'No. Each MsgLoop task fires once, at the time you pick — now, in a few minutes or hours, or at a clock time. There is no daily or weekly repeat, so to send the same message again you create a new task.',
   },
   {
+    question: 'Can I send different messages in one task?',
+    answer:
+      'Yes. One task holds up to 30 message boxes, each with its own text and count, and the whole set repeats as many times as you set — up to 2,000 sends in total. Every message in the task goes to the same one number.',
+  },
+  {
     question: 'How many times can MsgLoop send one message?',
     answer:
-      'Up to 500 times per task, to one number per task. The number must be 7–15 digits with its country code and no leading 0. Group chats are not supported — MsgLoop opens a one-to-one chat.',
+      'Up to 2,000 sends per task, to one number per task. Each message box has its own count, the set repeats, and the total across the task is capped at 2,000. The number must be 7–15 digits with its country code and no leading 0. Group chats are not supported — MsgLoop opens a one-to-one chat.',
   },
   {
     question: 'Where do my messages and my WhatsApp login live?',
@@ -65,6 +70,28 @@ const jsonLd = [
   },
   faqJsonLd,
 ];
+const highlights = [
+  {
+    title: 'Multi-message loop',
+    body: 'Up to 30 messages in one task, each with its own count, repeating to one number — 2,000 sends per task.',
+    href: '#features',
+  },
+  {
+    title: 'Schedule for later',
+    body: 'Now, in a few minutes, or at a clock time — the queue runs itself, one task at a time.',
+    href: '#features',
+  },
+  {
+    title: 'Resume from Recents',
+    body: 'A stopped or failed task is not lost. Pick it up from Recents and it carries on where it stopped.',
+    href: '#features',
+  },
+  {
+    title: 'Private by design',
+    body: 'No account, no server, no tracking — your login, tasks, and history stay on your phone.',
+    href: '#features',
+  },
+];
 ---
 
 <ProductLayout
@@ -75,14 +102,26 @@ const jsonLd = [
   jsonLd={jsonLd}
   developerSection
 >
-  <section>
+  <!-- ============ HERO ============ -->
+  <section class="product-hero">
     <div class="container narrow">
-      <h1>Send the same message, up to 500 times — on schedule.</h1>
-      <p class="lede">
+      <img
+        class="hero-mark"
+        src={`${base}icons/msgloop.svg`}
+        alt="MsgLoop mark — a loop arrow"
+        width="76"
+        height="76"
+      />
+      <h1>
+        Send the same message, up to
+        <span class="green">2,000 times</span> — on schedule.
+      </h1>
+      <p class="hero-lede">
         MsgLoop is a <strong>local-first WhatsApp message scheduler</strong>
-        for Android. Log in once inside the app, then send one message up to
-        500 times — right now, or at a time you pick — and queue several
-        tasks to run one after another. Everything runs on your phone:
+        for Android. Write up to <strong>30 messages</strong>, each with its
+        own count, and set how many times the set repeats — up to
+        <strong>2,000 sends to one number</strong>, right now or at a time
+        you pick. Everything runs on your phone:
         <strong>no account, no server, no tracking</strong>, and no data
         leaves the device except through WhatsApp itself.
       </p>
@@ -90,16 +129,21 @@ const jsonLd = [
         <li><strong>Built with:</strong> Kotlin · Android</li>
         <li><strong>Runs on:</strong> Android</li>
         <li><strong>Price:</strong> Free</li>
-        <li><strong>Latest release:</strong> r68</li>
+        <li><strong>Latest release:</strong> v1.0.0-r68</li>
       </ul>
-      <p class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/nadeemdevapps/downloads/releases/download/msgloop-v1.0.0-r68/MsgLoop-v1.0.0.apk">Download MsgLoop APK</a>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#how-it-works">See how it works</a>
+        <a class="btn btn-secondary" href="#warning">Read the warning</a>
+      </div>
+      <p class="hero-note">
+        Download the app —
+        <a href="https://github.com/nadeemdevapps/downloads/releases/download/msgloop-v1.0.0-r68/MsgLoop-v1.0.0.apk">Download MsgLoop APK (v1.0.0-r68) →</a>
       </p>
-      <p class="get-app">After downloading, tap the file and allow install from your browser if your phone asks.</p>
     </div>
   </section>
 
-  <section class="section-alt">
+  <!-- ============ WARNING ============ -->
+  <section class="section-alt" id="warning">
     <div class="container narrow">
       <span class="kicker">Important</span>
       <h2>A warning before you use it</h2>
@@ -113,18 +157,52 @@ const jsonLd = [
     </div>
   </section>
 
-  <section>
+  <!-- ============ HIGHLIGHTS ============ -->
+  <section id="highlights">
     <div class="container">
-      <span class="kicker">Features</span>
-      <h2>What MsgLoop does</h2>
+      <div class="section-head">
+        <span class="kicker">Highlights</span>
+        <h2>What MsgLoop does best.</h2>
+        <p>
+          Four things that make the scheduler work — the full detail lives
+          below.
+        </p>
+      </div>
+      <div class="highlights-grid">
+        {
+          highlights.map((h) => (
+            <article class="card highlight-card">
+              <h3>{h.title}</h3>
+              <p>{h.body}</p>
+              <a class="highlight-link" href={h.href}>
+                See the features →
+              </a>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section-alt" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Features</span>
+        <h2>What MsgLoop does</h2>
+      </div>
       <div class="product-grid">
+        <article class="card">
+          <h3>Multi-message loop</h3>
+          <p>One task holds up to 30 message boxes, each with its own text and count. Set how many times the whole set repeats — the total across the task is capped at 2,000 sends, all to one number.</p>
+        </article>
         <article class="card">
           <h3>Schedule for later</h3>
           <p>Start now, in 5, 15, or 30 minutes, in 1 or 3 hours, or at a clock time — 9:00 PM by default, tomorrow if that time has already passed. An exact alarm fires the task at the time you picked when Android allows exact alarms; otherwise it fires on the system's inexact alarm.</p>
         </article>
         <article class="card">
-          <h3>Send now, up to 500 times</h3>
-          <p>One message to one number, repeated 1 to 500 times. The number must be 7–15 digits with its country code and no leading 0, and the message can span several lines.</p>
+          <h3>Send now, up to 2,000 times</h3>
+          <p>One message to one number, repeated 1 to 2,000 times. The number must be 7–15 digits with its country code and no leading 0, and the message can span several lines.</p>
         </article>
         <article class="card">
           <h3>A delay you control</h3>
@@ -140,7 +218,7 @@ const jsonLd = [
         </article>
         <article class="card">
           <h3>Keeps going in the background</h3>
-          <p>Sending runs in a foreground service, so it continues with the app closed or the phone locked, with a notification showing progress. If the system kills the service mid-task, it resumes from where it stopped, with the sent and failed counts intact.</p>
+          <p>Sending keeps running in the background, so it continues with the app closed or the phone locked, with a notification showing progress. If the system stops it mid-task, it resumes from where it stopped, with the sent and failed counts intact.</p>
         </article>
         <article class="card">
           <h3>Live progress and time estimate</h3>
@@ -157,6 +235,14 @@ const jsonLd = [
         <article class="card">
           <h3>History of finished tasks</h3>
           <p>The last 30 finished tasks stay on the phone, with the number, how many of the count were sent and how many failed, the result — completed, stopped, failed, or login required — when it finished, and the first 200 characters of the message.</p>
+        </article>
+        <article class="card">
+          <h3>Resume from Recents</h3>
+          <p>A task that stopped or failed is not lost. Pick it up from Recents and it resumes from where it stopped, instead of starting over from the first message.</p>
+        </article>
+        <article class="card">
+          <h3>Saved messages</h3>
+          <p>Save the messages you send often and reuse them in new tasks, instead of typing them again each time.</p>
         </article>
         <article class="card">
           <h3>One-time login, saved on the phone</h3>
@@ -178,21 +264,22 @@ const jsonLd = [
     </div>
   </section>
 
-  <section class="section-alt">
+  <!-- ============ HOW IT WORKS ============ -->
+  <section id="how-it-works">
     <div class="container narrow">
       <span class="kicker">How it works</span>
       <h2>Three steps, then it runs itself</h2>
-      <ol>
+      <ol class="steps">
         <li>
           <strong>Connect WhatsApp once.</strong> Open the setup screen, scan
           the QR code in the app's own browser, and tap Continue — the session
           is saved on your phone.
         </li>
         <li>
-          <strong>Write the task.</strong> Enter the number, the message, how
-          many times to send it, the delay between sends, and when to start.
-          A review line shows the count, the delay, and how long it will
-          take before you confirm.
+          <strong>Write the messages.</strong> Add up to 30 message boxes,
+          give each its own count, set how many times the set repeats and
+          the delay between sends. A review line shows the total sends and
+          how long it will take before you confirm.
         </li>
         <li>
           <strong>Send now or queue it.</strong> The task runs in the
@@ -204,47 +291,188 @@ const jsonLd = [
       <p>
         One task sends to one number. There is no daily or weekly repeat, no
         group chats, and no sending to several numbers at once — each task is
-        a single message, to a single number, at a single time.
+        a set of messages, to a single number, at a single time.
       </p>
     </div>
   </section>
 
-  <section>
-    <div class="container narrow">
-      <span class="kicker">Questions</span>
-      <h2>Frequently asked questions</h2>
-      {faqs.map((faq) => (
-        <>
-          <h3>{faq.question}</h3>
-          <p>{faq.answer}</p>
-        </>
-      ))}
+  <!-- ============ FAQ ============ -->
+  <section class="section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>Questions, answered.</h2>
+      </div>
+      <div class="faq-list">
+        {
+          faqs.map((faq) => (
+            <details class="faq-item">
+              <summary>{faq.question}</summary>
+              <div class="faq-body">
+                <p>{faq.answer}</p>
+              </div>
+            </details>
+          ))
+        }
+      </div>
     </div>
   </section>
 
-  <section>
+  <!-- ============ GET MSGLOOP ============ -->
+  <section id="get">
     <div class="container narrow">
-      <p class="muted">Privacy and Terms are already live on this site — see the links above.</p>
+      <span class="kicker">Get MsgLoop</span>
+      <h2>Download the app.</h2>
+      <p class="lede">
+        The latest release is <strong>v1.0.0-r68 for Android</strong> — free.
+        Download the APK and install it on your phone.
+      </p>
+      <p class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/nadeemdevapps/downloads/releases/download/msgloop-v1.0.0-r68/MsgLoop-v1.0.0.apk">Download MsgLoop APK</a>
+      </p>
+      <p class="muted">
+        After downloading, tap the file and allow install from your browser if
+        your phone asks. Privacy and Terms are already live on this site — see
+        the links above.
+      </p>
     </div>
   </section>
 </ProductLayout>
 
 <style>
+  /* ---------- Product hero (Tsumly/Kaizenly pattern) ---------- */
+  .product-hero {
+    padding: 72px 0 64px;
+    text-align: center;
+  }
+  .hero-mark { margin-bottom: 20px; }
+  .product-hero h1 {
+    font-size: clamp(40px, 6vw, 64px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 0 0 20px;
+  }
+  .product-hero h1 .green { color: #25d366; }
+  .hero-lede {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--color-ink-secondary);
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .hero-lede strong { color: var(--color-ink); font-weight: 600; }
   .facts {
     list-style: disc;
-    margin: 24px 0 0;
+    margin: 24px auto 0;
     padding-left: 20px;
     color: var(--color-ink-muted);
     font-size: 15px;
+    text-align: left;
+    max-width: 420px;
   }
   .facts li { margin-bottom: 4px; }
   .facts li:last-child { margin-bottom: 0; }
   .facts strong { color: var(--color-ink); }
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 28px;
+  }
+  .hero-note { margin-top: 20px; font-size: 15px; }
+
+  /* ---------- Section heads ---------- */
+  .section-head { text-align: center; margin-bottom: 40px; }
+  .section-head h2 { margin-bottom: 8px; }
+  .section-head p {
+    color: var(--color-ink-muted);
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  /* ---------- Highlights ---------- */
+  .highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+  .highlight-card h3 { margin-bottom: var(--space-xs); }
+  .highlight-card p { margin-bottom: 12px; }
+  .highlight-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-link);
+  }
+
+  /* ---------- Steps ---------- */
+  .steps { padding-left: 20px; }
+  .steps li { margin-bottom: 16px; }
+  .steps li:last-child { margin-bottom: 0; }
+
+  /* ---------- FAQ (Tsumly pattern, main-repo tokens) ---------- */
+  .faq-list {
+    max-width: 780px;
+    margin: 0 auto;
+    display: grid;
+    gap: 12px;
+  }
+  .faq-item {
+    border-radius: 20px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-hairline);
+    overflow: hidden;
+  }
+  .faq-item summary {
+    padding: 22px 26px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    color: var(--color-ink);
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: "+";
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--color-surface-highlight);
+    color: var(--color-ink);
+    font-size: 20px;
+    font-weight: 700;
+    transition: transform 0.25s ease;
+  }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item .faq-body {
+    padding: 0 26px 24px;
+    color: var(--color-ink-secondary);
+    font-size: 16px;
+  }
+  .faq-item .faq-body p { margin-bottom: 0; }
+  .faq-item .faq-body strong { color: var(--color-ink); }
+
+  /* ---------- Get section ---------- */
   .cta-row {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
     margin-top: 24px;
   }
-  .get-app { margin-top: 16px; }
+  #get .muted { margin-top: 16px; }
+
+  @media (max-width: 840px) {
+    .highlights-grid { grid-template-columns: 1fr; }
+    .product-hero { padding: 56px 0 48px; }
+  }
 </style>
