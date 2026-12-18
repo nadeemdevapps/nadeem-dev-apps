@@ -1,43 +1,76 @@
 ---
 import KaizenLayout from '../layouts/KaizenLayout.astro';
 
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
 const groups = [
   {
     id: 'focus',
     title: 'Focus sessions',
     blurb: 'Setting up a session, the block screen, and the celebration when it ends.',
+    shots: [
+      {
+        src: 'screenshots/kaizenly-home.jpg',
+        caption: 'Home — pick your session',
+        alt: 'Kaizenly home screen with session length presets and slide to start',
+      },
+      {
+        src: 'screenshots/kaizenly-block-dark.jpg',
+        caption: 'Live session countdown',
+        alt: 'Kaizenly block screen in dark mode counting down a running session',
+      },
+    ],
   },
   {
     id: 'routines',
     title: 'Routines',
     blurb: 'Three routines, their schedules, and the streak they keep alive.',
+    shots: [
+      {
+        src: 'screenshots/kaizenly-routines.jpg',
+        caption: 'Weekly routines',
+        alt: 'Kaizenly routines screen with three routines and a weekly schedule',
+      },
+    ],
   },
   {
     id: 'tower',
     title: 'The Tower',
     blurb: 'The streak, built — blocks, floors, and reserve blocks.',
+    shots: [],
   },
   {
     id: 'stats',
     title: 'Stats',
     blurb: 'Day, month, and year — every finished session, in one place.',
+    shots: [
+      {
+        src: 'screenshots/kaizenly-stats.jpg',
+        caption: 'Your stats',
+        alt: 'Kaizenly stats screen showing a month of finished sessions',
+      },
+    ],
   },
   {
     id: 'widgets',
     title: 'Widgets',
     blurb: 'The preset widget and the streak widget, on the home screen.',
+    shots: [],
   },
   {
     id: 'settings',
     title: 'Settings & backup',
     blurb: 'Theme, haptics, reminders, and the local backup.',
+    shots: [],
   },
 ];
+
+const SLOTS_PER_GROUP = 3;
 ---
 
 <KaizenLayout
   title="Gallery — Kaizenly"
-  description="Real screens from the Kaizenly app — focus sessions, routines, the Tower, stats, widgets, and settings. App screenshots are on the way."
+  description="Real screens from the Kaizenly app — focus sessions, routines, the Tower, stats, widgets, and settings."
 >
   <section class="section" id="top">
     <div class="container">
@@ -45,8 +78,8 @@ const groups = [
         <span class="kicker">Gallery</span>
         <h2>See Kaizenly.</h2>
         <p>
-          Real screens from the app — in light and dark. App screenshots are
-          on the way; this page will fill in as they arrive.
+          Real screens from the app — in light and dark. More screenshots
+          are on the way; this page will keep filling in as they arrive.
         </p>
       </div>
     </div>
@@ -61,7 +94,19 @@ const groups = [
             <p>{g.blurb}</p>
           </div>
           <div class="gallery-grid">
-            {[0, 1, 2].map(() => (
+            {g.shots.map((shot) => (
+              <figure class="shot reveal">
+                <img
+                  src={`${base}${shot.src}`}
+                  alt={shot.alt}
+                  width="921"
+                  height="1958"
+                  loading="lazy"
+                />
+                <figcaption>{shot.caption}</figcaption>
+              </figure>
+            ))}
+            {Array.from({ length: SLOTS_PER_GROUP - g.shots.length }).map(() => (
               <div class="shot-placeholder reveal">
                 <span class="shot-glyph" aria-hidden="true">▯</span>
                 <span class="shot-label">Screenshot coming soon</span>

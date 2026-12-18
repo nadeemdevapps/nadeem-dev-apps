@@ -2022,6 +2022,27 @@ button {
   margin-top: 8px;
 }
 
+.shot {
+  margin: 0;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--surface);
+  border: 1px solid var(--outline);
+  border-radius: var(--radius-card);
+}
+
+.shot figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  color: var(--ink-2);
+}
+
 .shot-placeholder {
   aspect-ratio: 9 / 16;
   display: flex;
