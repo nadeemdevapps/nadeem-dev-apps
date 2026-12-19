@@ -8,11 +8,11 @@ const siteHome = 'https://nadeem-dev-apps.pages.dev/';
 const faqs = [
   {
     q: 'What is Kaizenly?',
-    a: 'Kaizenly is a strict focus guard for Android. You pick a duration and a bag — a named set of distracting apps — and every app in the active bag is blocked until the session ends. Leaving early costs parachutes, and there is no easy way out: that strictness is the point. All three bags, all six slots per bag, routines, and soundscapes are free — and so are sessions up to 12 hours (custom card) and silence during sessions. Everything in the app is free.',
+    a: 'Kaizenly is a strict focus guard for Android. You pick a duration and a bag — a named set of distracting apps — and every app in the active bag is blocked until the session ends. Leaving early costs parachutes, and there is no easy way out: that strictness is the point. All three bags, all six slots per bag, routines, and soundscapes are free — and so are sessions up to 15 hours (custom card) and silence during sessions. Everything in the app is free.',
   },
   {
     q: 'How much does Kaizenly cost?',
-    a: 'Everything is free. Bags, routines, soundscapes, and parachutes are all free — and so are the custom card, sessions up to 12 hours, and silence / Do Not Disturb during sessions. There is no purchase in the app, and none is planned.',
+    a: 'Everything is free. Bags, routines, soundscapes, and parachutes are all free — and so are the custom card, sessions up to 15 hours, and silence / Do Not Disturb during sessions. There is no purchase in the app, and none is planned.',
   },
   {
     q: 'How do I get parachutes?',
@@ -117,15 +117,14 @@ const highlights = [
           and there is no easy way out. That strictness is the point.
         </p>
         <ul class="facts">
-          <li><strong>Built with:</strong> Kotlin · Android</li>
           <li><strong>Runs on:</strong> Android</li>
           <li><strong>Price:</strong> Free</li>
         </ul>
         <div class="hero-ctas">
-          <a class="btn btn-primary" href={`${base}features/#focus`}>See how it works</a>
-          <a class="btn btn-secondary" href={`${base}features/#parachutes`}>How to get parachutes</a>
+          <a class="btn btn-primary" href="https://github.com/nadeemdevapps/blockit-kaizenly/releases/latest/download/kaizenly-release.apk">Download Kaizenly APK</a>
+          <a class="btn btn-secondary" href="https://github.com/nadeemdevapps/blockit-kaizenly/releases">Download from GitHub</a>
         </div>
-        <p class="hero-note">Free and open source — <a href="https://github.com/nadeemdevapps/blockit-kaizenly/releases/latest/download/kaizenly-release.apk">download the APK directly</a> or <a href="https://github.com/nadeemdevapps/blockit-kaizenly/releases">get it on GitHub</a>.</p>
+        <p class="hero-note">Free and open source · <a href={`${base}features/#focus`}>See how it works</a> · <a href={`${base}features/#parachutes`}>How to get parachutes</a></p>
       </div>
 
       <div class="hero-visual reveal reveal-scale" style="--d: 0.15s">

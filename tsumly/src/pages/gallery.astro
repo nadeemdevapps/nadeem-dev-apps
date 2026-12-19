@@ -38,26 +38,7 @@ const groups = [
     </div>
   </section>
 
-  <!-- ============ SCREENSHOT GROUPS ============ -->
-  {
-    groups.map((g, gi) => (
-      <section class={gi % 2 === 0 ? 'section alt' : 'section'} id={g.id}>
-        <div class="container">
-          <div class="section-head reveal">
-            <h2>{g.title}</h2>
-          </div>
-          <div class="gallery-grid">
-            {Array.from({ length: g.slots }).map((_, i) => (
-              <figure class="gallery-slot reveal" style={`--d: ${i * 0.08}s`}>
-                <span>Screenshot coming soon</span>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-    ))
-  }
-
+  <!-- Screenshot groups hidden until real screenshots arrive (audit 2026-12-19). -->
   <script>
     // Same restrained reveals as the home page.
     var els = document.querySelectorAll('.reveal');

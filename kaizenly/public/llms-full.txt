@@ -44,7 +44,7 @@ bag — a named set of distracting apps — and every app in the active bag is
 blocked until the session ends. Leaving early costs parachutes, and there is
 no easy way out: that strictness is the point. All three bags, all six slots
 per bag, routines, and soundscapes are free — and so are sessions up to
-12 hours (custom card) and silence during sessions. Everything in the app
+15 hours (custom card) and silence during sessions. Everything in the app
 is free.
 
 Q: How much does Kaizenly cost?
@@ -150,9 +150,9 @@ the way of the essentials.
 Presets — and the wheel: start in one tap with 15 minutes, 45 minutes, or 3
 hours. Or spin the wheel: up to three of your own presets, from 1 to 720
 minutes. Sessions over 3 hours need at least one parachute on board — and
-the wheel runs all the way to 720 minutes, free for everyone. The Custom
-card is free: it sets the wheel to 12 hours (720 minutes) and lets it run
-from 3 to 12 hours.
+the wheel runs all the way to 900 minutes, free for everyone. The Custom
+card is free: it sets the wheel to 15 hours (900 minutes) and lets it run
+from 3 to 15 hours.
 Tapping a preset animates the wheel to the new value — one tick per minute
 crossed.
 
@@ -167,7 +167,7 @@ consumed). A short tap only shows a HOLD hint and does nothing.
 
 Routine-aware sessions: a session that would end inside a routine window
 stretches to the end of that window instead — when a routine is enabled and
-you have a parachute. One focus, no gaps. The stretch is capped at 12 hours
+you have a parachute. One focus, no gaps. The stretch is capped at 15 hours
 from now.
 
 Leaving early: slide to exit and the handle answers honestly — with no
@@ -233,7 +233,7 @@ minutes of session lay today's block.”
 Built like the app — knobs, not fields: each routine has a name (rename it —
 up to 10 characters), a start time and an end time set with rotating knobs, and
 seven day faders for the days it runs. A routine's window can be anywhere from
-5 to 720 minutes long. Turning all seven days off switches the routine off.
+5 to 900 minutes long. Turning all seven days off switches the routine off.
 
 Switching a routine on: three checks, in order — at least one parachute on
 board, no unresolved overlap with another routine, and the system permission
@@ -351,10 +351,10 @@ calendar, the Tower is for the streak.
 Two widgets, no app-opening required. Start a session or check the streak
 right from where your phone already is.
 
-Preset widget: up to three of your presets, 1–720 minutes. Tap a preset to
+Preset widget: up to three of your presets, 1–900 minutes. Tap a preset to
 open the app with that timer; the play button starts a session straight away.
 While a session runs, the widget becomes a countdown with the time remaining.
-Add or edit presets in the wheel editor — up to three, from 1 to 720 minutes.
+Add or edit presets in the wheel editor — up to three, from 1 to 900 minutes.
 
 Streak widget: the last 28 days, 4 week rows. Twenty-eight days on the home
 screen, today ringed. After 8 PM, if today is still empty, the widget pulses
@@ -430,7 +430,7 @@ Free:
 - All 4 soundscapes — Rain, Waves, White Noise, City
 - Parachutes earned free by the streak
 - The Tower, stats, widgets, and local backup
-- Sessions up to 12 hours — the custom card, 3 to 12 hours
+- Sessions up to 15 hours — the custom card, 3 to 15 hours
 - Silence during sessions — Do Not Disturb while you focus
 
 There is no purchase in the app, and none is planned.
@@ -478,7 +478,7 @@ bags, routines, and settings live on the phone, and the only backup is a file
 exported by the user.
 
 Everything is free — sounds, bags, routines, and parachutes, and so are the
-custom card, sessions up to 12 hours, and silence during sessions. The app is
+custom card, sessions up to 15 hours, and silence during sessions. The app is
 free and open source: the Android APK is available from GitHub
 Releases (https://github.com/nadeemdevapps/blockit-kaizenly/releases).
 
@@ -532,7 +532,7 @@ A strict focus guard for Android. Pick a duration and a bag of distracting
 apps; they stay blocked until the session ends. Leaving early costs
 parachutes — earned free, never sold.
 
-- Free now — Sounds, bags, routines, and parachutes are all free — and so are the custom card, sessions up to 12 hours, and silence during sessions. Everything Kaizenly does is free.
+- Free now — Sounds, bags, routines, and parachutes are all free — and so are the custom card, sessions up to 15 hours, and silence during sessions. Everything Kaizenly does is free.
 - No account — No sign-up, no sign-in. Nothing to create, nothing to forget, nothing to delete.
 - Local-first — Sessions, bags, routines, and settings stay on the device. The only backup is a file exported by the user.
 - No tracking — No analytics, no ads, no trackers. The app does not phone home.

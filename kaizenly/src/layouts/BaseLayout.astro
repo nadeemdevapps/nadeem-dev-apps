@@ -88,7 +88,7 @@ const breadcrumbLd = {
       ))
     }
     <script is:inline>
-      // Theme: light is the fresh-install default (like the app); the toggle
+      // Theme: system is the default (locked ecosystem rule); the toggle
       // stores the choice in localStorage under the shared key 'nda-theme'
       // (same key as the main site and Tsumly). Dark is the design anchor.
       // A stored 'system' choice (set on another site) follows the OS.
@@ -111,10 +111,10 @@ const breadcrumbLd = {
           var mode =
             saved === 'dark' || saved === 'light' || saved === 'system'
               ? saved
-              : 'light';
+              : 'system';
           apply(mode);
           mq.addEventListener('change', function () {
-            if ((localStorage.getItem('nda-theme') || 'light') === 'system')
+            if ((localStorage.getItem('nda-theme') || 'system') === 'system')
               apply('system');
           });
         } catch (e) {}

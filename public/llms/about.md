@@ -60,7 +60,7 @@ Nadeem plans the product, designs the interface, directs the build, and reviews 
 
 ### Are Nadeem's apps free to use?
 
-Yes. Everything Nadeem makes is free to use right now — including Kaizenly's custom sessions of 3 to 12 hours. There is nothing to pay for.
+Yes. Everything Nadeem makes is free to use right now — including Kaizenly's custom sessions up to 15 hours (900 minutes). There is nothing to pay for.
 
 ### How can I contact Nadeem?
 

@@ -19,7 +19,7 @@ The name comes from **Kaizen** — a Japanese idea meaning "change for the bette
 - **The Tower** — five minutes a day lays a block. Seven blocks make a floor. Your streak, built where you can watch it grow.
 - **Parachutes, earned free** — focus for 30 minutes a day and the streak pays you in parachutes — the first 10 days pay double. Never sold.
 
-Everything is free. A custom card, 720-minute sessions, and silence / Do Not Disturb during sessions are all free, and there is no purchase in the app.
+Everything is free. A custom card, 900-minute sessions, and silence / Do Not Disturb during sessions are all free, and there is no purchase in the app.
 
 ## Built by Nadeem
 

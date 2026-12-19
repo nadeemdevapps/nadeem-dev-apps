@@ -16,7 +16,7 @@ const itemListJsonLd = {
     '@type': 'ListItem',
     position: index + 1,
     name: project.name,
-    url: new URL(`${base}${project.link?.href ?? ''}`, siteUrl).href,
+    url: project.link?.external ? project.link.href : new URL(`${base}${project.link?.href ?? ''}`, siteUrl).href,
   })),
 };
 ---

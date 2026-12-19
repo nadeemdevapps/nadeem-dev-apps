@@ -65,7 +65,6 @@ const groups = [
   },
 ];
 
-const SLOTS_PER_GROUP = 3;
 ---
 
 <KaizenLayout
@@ -86,7 +85,7 @@ const SLOTS_PER_GROUP = 3;
   </section>
 
   {
-    groups.map((g, gi) => (
+    groups.filter((g) => g.shots.length > 0).map((g, gi) => (
       <section class={`section${gi % 2 === 1 ? ' alt' : ''}`} id={g.id}>
         <div class="container">
           <div class="section-head reveal">
@@ -105,12 +104,6 @@ const SLOTS_PER_GROUP = 3;
                 />
                 <figcaption>{shot.caption}</figcaption>
               </figure>
-            ))}
-            {Array.from({ length: SLOTS_PER_GROUP - g.shots.length }).map(() => (
-              <div class="shot-placeholder reveal">
-                <span class="shot-glyph" aria-hidden="true">▯</span>
-                <span class="shot-label">Screenshot coming soon</span>
-              </div>
             ))}
           </div>
         </div>

@@ -28,12 +28,12 @@
 - Free in this version: all 3 bags with 6 slots each, 3 routines (each routine its own bag), all 4 soundscapes (Rain, Waves, White Noise, City), and parachutes earned free by the parachute streak.
 - Parachute streak: a qualifying day is a day with at least one session of 30 minutes of actual focus. First 10 days pay double (day 3 earns +2; day 10 earns +6 with its bonus; cumulative totals 3→2, 6→8, 10→20, 15→25, 20→35, 30→45). A missed day resets the streak to 0; Tower reserve blocks do not save it. Cap 99.
 - Parachute costs: a 30-minute break costs 1; exiting early costs 1 + 1 per hour left (minimum 2); holding to extend and starting a session over 3 hours need one on board (not consumed); enabling a routine needs one.
-- Also free: sessions up to 12 hours (custom card) and silence / Do Not Disturb during sessions. There is no purchase in the app, and none is planned.
+- Also free: sessions up to 15 hours (custom card) and silence / Do Not Disturb during sessions. There is no purchase in the app, and none is planned.
 - The Tower: 5 minutes of focus a day lays one block; 7 blocks make a floor; 3 reserve blocks are spent automatically on missed days; 10 days in a row restores one spent reserve.
 - The daily streak: 1 minute a day keeps it alive; 5 minutes on the first day; weeks run Monday to Sunday; an evening reminder at 8:30 PM.
 - Local-first: no account, no sign-up, no server, no analytics, no ads, no trackers. Backup is a local JSON file you export and import yourself.
 - Enforcement: the notification shade, recents, and power menu close, floating windows are dismissed, the block comes back on its own even if the app was closed, and it survives a reboot; up to 3 × 60-second settings passes per session.
-- Sessions: presets 15 minutes, 45 minutes, 3 hours; a wheel with up to 3 of your own presets (1–720 minutes); slide to start; hold 3 seconds to extend +15 minutes (up to +60 per session).
+- Sessions: presets 15 minutes, 45 minutes, 3 hours; a wheel with up to 3 of your own presets (1–900 minutes); slide to start; hold 3 seconds to extend +15 minutes (up to +60 per session).
 - Stats: Day / Month / Year. Widgets: a preset widget (up to 3 presets) and a streak widget (last 28 days).
 - Theme: Light, Automatic, Dark. A fresh install starts in Light.
 
